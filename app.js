@@ -25,6 +25,7 @@ function save() {
 }
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const WORDS = ['zero', 'uno', 'due', 'tre', 'quattro', 'cinque', 'sei', 'sette', 'otto', 'nove', 'dieci', 'undici', 'dodici'];
 const pts = (n) => (n === 1 ? '1 punto' : `${n} punti`);
 const emptyHand = () => ({ type: 'cards', numbers: [], bonuses: [], double: false });
 
@@ -167,7 +168,7 @@ function sheetView() {
       <div class="slots ${full ? 'full' : ''}" aria-hidden="true">${slots}<span>${full ? `Flip 7! +${FLIP7_BONUS}` : `${cards.numbers.length} su 7`}</span></div>
       <div class="cards" role="group" aria-label="Carte numero">${NUMBERS.map((n) => {
         const on = cards.numbers.includes(n);
-        return `<button class="card" style="--c:var(--n${n})" data-act="number" data-n="${n}" data-key="n${n}" aria-pressed="${on}" ${full && !on ? 'disabled' : ''}>${n}</button>`;
+        return `<button class="card" style="--c:var(--n${n})" data-act="number" data-n="${n}" data-key="n${n}" aria-pressed="${on}" ${full && !on ? 'disabled' : ''}>${n}<small aria-hidden="true">${WORDS[n]}</small></button>`;
       }).join('')}</div>
       <div class="cards mods" role="group" aria-label="Carte bonus">
         ${BONUSES.map((n) => `<button class="card mod" data-act="bonus" data-n="${n}" data-key="b${n}" aria-pressed="${cards.bonuses.includes(n)}">+${n}</button>`).join('')}

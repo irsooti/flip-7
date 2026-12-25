@@ -1,6 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#0c4a4e"/>
-  <rect x="150" y="106" width="212" height="300" rx="30" fill="#f26b4e" transform="rotate(-14 256 256)"/>
-  <rect x="150" y="106" width="212" height="300" rx="30" fill="#fff" transform="rotate(6 256 256)"/>
-  <path d="M196 176h124v44l-62 126h-56l58-120h-64z" fill="#0c4a4e" transform="rotate(6 256 256)"/>
+  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#1fc3c0"/><stop offset=".5" stop-color="#3b86d6"/><stop offset="1" stop-color="#b48ae6"/></linearGradient></defs>
+  <rect width="512" height="512" fill="url(#g)"/>
+  <g stroke="#2b2d7c" stroke-width="9">
+    <rect x="196" y="112" width="120" height="250" rx="14" fill="#2c62b5" transform="rotate(-44 256 400)"/>
+    <rect x="196" y="112" width="120" height="250" rx="14" fill="#2ba7a4" transform="rotate(44 256 400)"/>
+    <rect x="196" y="112" width="120" height="250" rx="14" fill="#e0343a" transform="rotate(-23 256 400)"/>
+    <rect x="196" y="112" width="120" height="250" rx="14" fill="#f3b52f" transform="rotate(23 256 400)"/>
+    <rect x="174" y="118" width="164" height="282" rx="18" fill="#fff4d9"/>
+  </g>
+  <path d="M200 164h112v46l-46 144h-52l46-138h-60z" fill="#e0343a" stroke="#2b2d7c" stroke-width="10" stroke-linejoin="round"/>
 </svg>

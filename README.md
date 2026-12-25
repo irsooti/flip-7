@@ -21,4 +21,4 @@ npm test
 
 Si pubblica caricando la cartella su un qualsiasi hosting statico (Vercel, GitHub Pages...). L'uso offline richiede HTTPS.
 
-Il font Lilita One è distribuito con licenza OFL (`fonts/LICENSE.txt`).
+Il font Bebas Neue è distribuito con licenza OFL (`fonts/LICENSE.txt`).
